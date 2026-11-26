@@ -15,7 +15,7 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="14주차실습2_8.3.c">
+    <ClCompile Include="14주차실습13_8.6.c">
       <Filter>소스 파일</Filter>
     </ClCompile>
   </ItemGroup>
